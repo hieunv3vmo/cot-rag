@@ -1,0 +1,27 @@
+[
+    {
+        "id": "q1",
+        "query": "Who is the CEO of OpenAI?",
+        "type": "Simple Fact"
+    },
+    {
+        "id": "q2",
+        "query": "Who has more employees, Microsoft or Apple in 2024?",
+        "type": "Comparison"
+    },
+    {
+        "id": "q3",
+        "query": "What is the capital of the country where the 2024 Summer Olympics were held?",
+        "type": "Multi-hop"
+    },
+    {
+        "id": "q4",
+        "query": "Tell me about the Python programming language vs the python snake.",
+        "type": "Ambiguity/Comparison"
+    },
+    {
+        "id": "q5",
+        "query": "List the main characters in the movie Inception.",
+        "type": "List"
+    }
+]

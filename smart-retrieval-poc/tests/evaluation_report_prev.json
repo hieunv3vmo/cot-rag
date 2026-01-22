@@ -1,0 +1,47 @@
+[
+  {
+    "id": "q1",
+    "query": "Who is the CEO of OpenAI?",
+    "type": "Simple Fact",
+    "duration": 18.79,
+    "answer": "Sam Altman is the CEO of OpenAI. He was removed by the board on November 17, 2023, due to concerns about AI safety and allegations of abusive behavior, but was reinstated five days later on November 22, 2023, following pressure from employees and investors [Source: Removal of Sam Altman from OpenAI].",
+    "source_count": 6,
+    "needs_clarification": false
+  },
+  {
+    "id": "q2",
+    "query": "Who has more employees, Microsoft or Apple in 2024?",
+    "type": "Comparison",
+    "duration": 21.37,
+    "answer": "Microsoft has over 50,000 employees at its Redmond campus alone, indicating a larger workforce than Apple, for which no 2024 employee count is provided in the context [Source: Microsoft campus].",
+    "source_count": 8,
+    "needs_clarification": false
+  },
+  {
+    "id": "q3",
+    "query": "What is the capital of the country where the 2024 Summer Olympics were held?",
+    "type": "Multi-hop",
+    "duration": 13.65,
+    "answer": "The capital of the country where the 2024 Summer Olympics were held (France) is Paris [Source: 2024 Summer Olympics, List of national capitals].",
+    "source_count": 4,
+    "needs_clarification": false
+  },
+  {
+    "id": "q4",
+    "query": "Tell me about the Python programming language vs the python snake.",
+    "type": "Ambiguity/Comparison",
+    "duration": 13.88,
+    "answer": "Python programming language is a high-level, general-purpose language known for readable syntax, supporting multiple paradigms like procedural, object-oriented, and functional programming. It was created by Guido van Rossum in the late 1980s and first released in 1991. Python emphasizes code readability, dynamic typing, and broad use in fields such as machine learning [Source: Python (programming language)]. In contrast, the python snake (genus Python) is a large constricting non-venomous snake native to tropical and subtropical regions of the Eastern Hemisphere. It includes up to 10 species like the Central African rock python, noted for its size and habitat in Africa and Asia. Pythons are known for their skin used in fashion and for their ecological role as predators [Source: Python (genus); Central African rock python].",
+    "source_count": 4,
+    "needs_clarification": false
+  },
+  {
+    "id": "q5",
+    "query": "List the main characters in the movie Inception.",
+    "type": "List",
+    "duration": 22.8,
+    "answer": "The main characters in the movie Inception include Dom Cobb (Leonardo DiCaprio), Arthur, and the ensemble cast featuring Ken Watanabe, Joseph Gordon-Levitt, Marion Cotillard, Elliot Page, Tom Hardy, Cillian Murphy, Tom Berenger, Dileep Rao, and Michael Caine [Source: Inception].",
+    "source_count": 8,
+    "needs_clarification": false
+  }
+]

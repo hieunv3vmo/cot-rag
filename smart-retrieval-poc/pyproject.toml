@@ -1,0 +1,13 @@
+[project]
+name = "smart-retrieval-poc"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "google-generativeai>=0.8.6",
+    "openai>=2.15.0",
+    "python-dotenv>=1.2.1",
+    "streamlit>=1.53.0",
+    "wikipedia>=1.4.0",
+]

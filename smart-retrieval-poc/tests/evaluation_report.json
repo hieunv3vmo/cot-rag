@@ -1,0 +1,47 @@
+[
+  {
+    "id": "q1",
+    "query": "Who is the CEO of OpenAI?",
+    "type": "Simple Fact",
+    "duration": 11.61,
+    "answer": "As of the latest information in late 2023 and 2024, Sam Altman is the CEO of OpenAI. He was removed by the board on November 17, 2023, but reinstated five days later on November 22, 2023, following board restructuring and pressure from employees and investors [Source: Removal of Sam Altman from OpenAI, Source: OpenAI].",
+    "source_count": 4,
+    "needs_clarification": false
+  },
+  {
+    "id": "q2",
+    "query": "Who has more employees, Microsoft or Apple in 2024?",
+    "type": "Comparison",
+    "duration": 16.96,
+    "answer": "Microsoft has more employees, with over 50,000 employees as of the data provided, whereas Apple\u2019s exact 2024 employee count is not specified but is implied to be lower [Source: Microsoft campus][Source: Apple Inc.]",
+    "source_count": 8,
+    "needs_clarification": false
+  },
+  {
+    "id": "q3",
+    "query": "What is the capital of the country where the 2024 Summer Olympics were held?",
+    "type": "Multi-hop",
+    "duration": 14.24,
+    "answer": "The 2024 Summer Olympics were held in France, and the capital of France is Paris [Source: 2024 Summer Olympics][Source: List of capitals of France].",
+    "source_count": 6,
+    "needs_clarification": false
+  },
+  {
+    "id": "q4",
+    "query": "Tell me about the Python programming language vs the python snake.",
+    "type": "Ambiguity/Comparison",
+    "duration": 17.77,
+    "answer": "Python, the programming language, is a high-level, general-purpose language created by Guido van Rossum in 1991. It emphasizes code readability, supports multiple programming paradigms, and is widely used in programming and machine learning. It is dynamically typed, garbage-collected, and has undergone major updates, with Python 3.x being the current series supported by the Python Software Foundation [Source: Python (programming language)]. On the other hand, the python snake refers to large constrictor snakes belonging to the Pythonidae family. For example, the reticulated python is the world's longest snake native to South and Southeast Asia, a non-venomous constrictor known for swimming and hunting by constriction [Source: Reticulated python]. Meanwhile, the Central African rock python is Africa's largest snake species, known for living in diverse habitats and preying on large animals [Source: Central African rock python]. Thus, while 'Python' as a language is a versatile software tool designed for human use, the 'python' snake is a powerful reptile species notable for its size and natural ecological role.",
+    "source_count": 8,
+    "needs_clarification": false
+  },
+  {
+    "id": "q5",
+    "query": "List the main characters in the movie Inception.",
+    "type": "List",
+    "duration": 14.73,
+    "answer": "The main characters in the movie Inception are Dom Cobb (Leonardo DiCaprio), Arthur, and other ensemble cast members including Ken Watanabe, Joseph Gordon-Levitt, Marion Cotillard, Elliot Page, Tom Hardy, Cillian Murphy, Tom Berenger, Dileep Rao, and Michael Caine [Source: Inception].",
+    "source_count": 10,
+    "needs_clarification": false
+  }
+]
